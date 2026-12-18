@@ -21,7 +21,7 @@ If the task calls for research, aim for a small, varied set of substantive refer
 
 ## Inspect actual pages
 
-Use browser automation or the available browser surface to open each candidate. When a screenshot facility is available, capture the initial viewport, meaningful sections below it, and mobile views when relevant. Dismiss overlays through ordinary UI controls where possible. Inspect a primary interaction when relevant to the brief.
+Use browser automation or the available browser surface to open each candidate. When a screenshot facility is available, capture the initial viewport, meaningful sections below it, and mobile views when relevant. Dismiss overlays through ordinary UI controls where possible. Inspect a primary interaction when relevant to the brief. If motion is part of the direction, observe an actual transition while scrolling, navigating, or interacting. Record what moves, what stays anchored, the trigger, approximate timing, and how the effect supports the message. Distinguish an observed transition from an inference based on static images.
 
 Record brief observations tied to visible details. A page's HTML or accessibility tree can help find content, but image-based inspection is necessary to assess the actual visual composition. Search snippets and page titles establish discovery only. If a candidate is inaccessible, blocked, or cannot be rendered, record that and use another source.
 

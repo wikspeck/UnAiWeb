@@ -7,6 +7,7 @@ Use this review after implementation or during an explicit design critique. Base
 - Desktop: first viewport, full-page composition, navigation and critical content.
 - Mobile: narrow layout, text wrapping, media cropping, controls, navigation, and horizontal overflow.
 - Relevant functional states: focus, hover, loading, empty, error, and success states if part of the task.
+- Motion: opening and section transitions, intermediate and final states, rapid or interrupted interactions, and reduced-motion behavior.
 - Primary user journey: check that the user can complete the main action and that the visual hierarchy supports it.
 
 Example viewport widths are 1440 and 390 CSS pixels. Adapt widths and states to the project's actual breakpoints and target devices.
@@ -26,6 +27,8 @@ Use evidence to classify issues as severe, moderate, or minor. A severe issue pr
 | Visual and verbal content | Do imagery, copy, colors, and iconography feel specific to this project? Are any elements filler or duplicate information? |
 | Responsive design | Do mobile layouts retain the main idea and reading order while fitting narrow screens? |
 | Usability | Do primary interactions work? Are navigation, labels, focus, contrast, and controls usable? |
+| Purpose | Does each section support a specific visitor question or action? Does any content exist mainly to make the page longer? |
+| Motion | Are transitions coordinated with the subject, readable and responsive? Does anything delay interaction, clip content, or move without adding value? |
 | Craft | Are alignments, image crops, edge treatments, spacing, and animation consistent and deliberate? |
 
 Consider the reference principles selected during research. Identify where the implementation succeeds, where it diverges unintentionally, and which choices are better suited to the brief.
@@ -34,7 +37,7 @@ Consider the reference principles selected during research. Identify where the i
 
 Review the page as a first-time visitor and as a critical designer. Look at the first viewport at a reduced scale to assess overall composition, then at normal scale for details.
 
-Search specifically for the clustered defaults described in SKILL.md. Name the visible issue and its impact. For instance:
+Search specifically for the clustered defaults described in SKILL.md and design.md. Test whether the site would still look appropriate if the subject changed to a completely unrelated industry. Inspect the whole page for repeated layouts, generic imagery, and repeated entrance effects. Name the visible issue and its impact. For instance:
 
 - Weak feedback: "The hero looks generic."
 - Actionable feedback: "In the desktop hero, the centered badge and two buttons have nearly equal visual emphasis to the title. The identical trio of cards beneath continues the template-like composition. Make the core product image the focal point, simplify the copy, and present benefits as a typographic list."
@@ -45,7 +48,7 @@ Avoid introducing novelty simply to make a site unusual. Preserve useful design 
 
 1. Prioritize severe issues and the few moderate issues with the greatest design impact. Keep each finding tied to an observed state.
 2. Choose concrete corrections and implement them within the user's scope. For critique-only requests, provide those corrections as recommendations with their rationale.
-3. Reopen or refresh the rendered page, capture relevant states, and compare them against the earlier observations. Exercise interactions affected by the changes.
+3. Reopen or refresh the rendered page, capture relevant states, and compare them against the earlier observations. Exercise interactions affected by the changes. If a motion sequence was revised, recheck both the intermediate and resting states at relevant sizes. Use motion.md for detailed checks.
 4. Continue while substantial problems remain that can reasonably be improved in scope. Stop when the brief is satisfied, material issues are resolved, or a real blocker prevents further checking.
 
 A compact working record can be useful:
