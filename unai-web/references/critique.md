@@ -20,6 +20,7 @@ Use evidence to classify issues as severe, moderate, or minor. A severe issue pr
 
 | Criterion | Questions to ask |
 | --- | --- |
+| Creative impact | Is the opening distinctive at thumbnail size? Can we identify a specific visual or interactive moment worth remembering? Does the page build on that idea? |
 | Identity | Is there a visual idea identifiable from the composition? Would changing the logo and copy make this look like an interchangeable template? |
 | Hierarchy | Can a visitor quickly identify the site, its purpose, and the main next action? Are secondary elements appropriately weighted? |
 | Composition | Does reading order feel intentional? Does spacing group related content, and do sections have meaningful visual rhythm? |
@@ -42,7 +43,9 @@ Search specifically for the clustered defaults described in SKILL.md and design.
 - Weak feedback: "The hero looks generic."
 - Actionable feedback: "In the desktop hero, the centered badge and two buttons have nearly equal visual emphasis to the title. The identical trio of cards beneath continues the template-like composition. Make the core product image the focal point, simplify the copy, and present benefits as a typographic list."
 
-Avoid introducing novelty simply to make a site unusual. Preserve useful design choices and proven interaction conventions.
+For expressive briefs, identify what the page offers beyond a cleaned-up template. Describe the signature composition or interaction and its relationship to the subject. If you can identify only colors, generic effects, animation, or different corner radii, revisit the underlying art direction.
+
+Prioritize changes that transform the overall visual impression: first-viewport composition, distinctive media, type hierarchy, or the progression of sections. Compare before and after at a small scale and in context. Preserve useful design choices and proven interaction conventions.
 
 ## Revise and re-evaluate
 

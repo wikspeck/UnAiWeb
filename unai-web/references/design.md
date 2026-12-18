@@ -13,7 +13,7 @@ Sketch two or three different compositions when the design is open-ended. Change
 - A product-first composition organized around comparisons, demonstrations, or real data.
 - An editorial narrative using a deliberate progression of scale, framing, and detail.
 
-Select a direction and establish a recognizable visual motif from the subject. Apply it to layout, crop, typography, motion, and interaction. A typographic concept, a specific photographic language, a recurring seam from a product, or the brand's own geometry can inspire this motif.
+For briefs asking for unusually creative or high-impact visuals, use art-direction.md to develop deeper creative premises and a signature moment. Select a direction and establish a recognizable visual motif from the subject. Apply it to layout, crop, typography, motion, and interaction. A typographic concept, a specific photographic language, a recurring seam from a product, or the brand's own geometry can inspire this motif.
 
 ## Identify AI slop by observable symptoms
 
