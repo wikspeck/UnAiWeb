@@ -1,0 +1,59 @@
+---
+name: unai-web
+description: Design, build, redesign, or visually critique websites and web interfaces with a distinctive, intentional visual identity. Use when creating frontends, landing pages, portfolios, product sites, dashboards, or other web UI where visual originality, live reference research, or design quality matters.
+---
+
+# UnAI Web
+
+Treat a website as an authored visual experience shaped by its content, audience, and purpose. Make the result feel specific to this project. Research, form a visual direction, implement it, inspect the rendered result, identify weaknesses, and make observable improvements.
+
+## 1. Establish the direction
+
+- Read the brief, existing brand assets, content, and project conventions. Respect any user-specified aesthetic, framework, layout, and functional requirements.
+- Identify the site's central content, primary user action, and desired mood. For an existing product, inspect its current UI and preserve purposeful patterns.
+- When the visual direction is open, consider two or three genuinely different compositions. Select one based on the content and audience. Choose a defining visual idea, such as a typographic system, an editorial composition, a striking product photograph, or an unusually purposeful navigation pattern.
+- Set a few project-specific visual decisions covering typography, color, spacing, layout, imagery, and motion. Apply them consistently throughout the page.
+
+## 2. Research visual references
+
+For a new visual direction or substantial redesign, read [references/research.md](references/research.md). Use available web search and browser tools to inspect relevant live pages and, where possible, capture their rendered appearance at desktop and mobile widths.
+
+Search beyond the same product category. Look for sources with transferable principles in typography, information architecture, imagery, composition, or interaction. Treat any reference supplied by the user as a priority. Adapt principles into a new composition using this project's own content, assets, and identity.
+
+If external access is unavailable, use supplied screenshots, local assets, or existing design material. Explicitly identify which references were actually inspected. A minor targeted edit can use the existing design as its reference.
+
+## 3. Design with intent
+
+Start with content and hierarchy. Give the primary section a strong silhouette at a glance and create rhythm through contrasting scales, surface treatments, whitespace, and composition. Use asymmetry or unusual layouts only when they clarify or enrich the experience.
+
+Watch for these repeated defaults, especially when several appear together:
+
+- Centered headline, tiny pill-shaped eyebrow, generic subtitle, two adjacent buttons, then three matching icon cards.
+- Purple-to-blue gradients, glowing blobs, frosted glass, dark rounded cards, icons in pastel squares, and heavy shadow on every element.
+- Uniform bento grids, equal-width containers, excessive cards inside cards, interchangeable section patterns, and identical rounded corners.
+- Stock AI phrasing, inflated claims, filler badges, decorative numbers, repeated calls to action, and generic imagery detached from the product.
+- A single stock typeface at nearly uniform size or weight, excessive centered text, and weak hierarchy.
+
+These are signals to investigate. Any individual pattern can be appropriate when supported by the project's visual direction or information architecture. Replace generic choices with context-specific alternatives. Useful alternatives include:
+
+- A large editorial headline with an asymmetric text-image relationship, an anchored visual focal point, or a full-bleed photograph.
+- An expressive display typeface paired with a readable text face, or a disciplined single-font system with clear scale and contrast.
+- Content-first layouts using lists, tables, ruled columns, overlapping imagery, or typographic sections according to what the user needs.
+- Carefully art-directed photos, illustrations, diagrams, or product imagery. Use available generation and licensed asset sources when appropriate. Keep the visual language coherent.
+- One purposeful animation or interactive detail that reinforces the product, navigation, or storytelling. Respect reduced-motion preferences.
+
+Prioritize legible text, semantic structure, keyboard access, visible focus, meaningful labels, reasonable loading performance, and responsive behavior. Preserve familiar interaction conventions where they matter to usability. Make every label, section and interactive element earn its place.
+
+## 4. Implement and inspect
+
+Build with the actual content, reusable project components, and the project's existing stack. Resolve mobile composition deliberately, including reading order, touch targets, media cropping, navigation, and text wrapping.
+
+When browser access is available, run the site and inspect screenshots of the rendered UI. Inspect the first viewport and complete scroll, then check representative mobile and desktop widths. Exercise primary interactions. Compare the result against the intended visual direction and the reference principles.
+
+Read [references/critique.md](references/critique.md) for a structured review and revision process. Perform at least one visual critique and correction pass for substantial frontend changes. For focused edits, inspect the affected view and any relevant responsive states. When a visual check cannot be performed, record the limitation and inspect the implementation as far as available tools permit.
+
+## 5. Finish
+
+Resolve material issues found within scope and recheck changed views. Report the implemented direction, consequential design changes, and actual verification performed. Include concise run instructions when delivering runnable work. Cite live references when they influenced a design decision. State any remaining verification limits.
+
+A distinctive result depends on the observable design and its fit for the brief. Self-assigned ratings are diagnostic aids and do not establish that a website is high quality.

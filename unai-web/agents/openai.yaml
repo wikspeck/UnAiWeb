@@ -1,0 +1,4 @@
+interface:
+  display_name: "UnAI Web"
+  short_description: "Design distinctive websites through research and critique"
+  default_prompt: "Use $unai-web to research, design, implement, and visually review this website."
